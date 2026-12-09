@@ -1,0 +1,8 @@
+[
+  {
+    "id": "Q1",
+    "prompt": "One batch uses 3 cups of flour for 2 cups of oats. How much flour is needed for 6 cups of oats if the ratio stays the same?",
+    "answer_id": "A1",
+    "answer_text": "Use 9 cups of flour because 6 cups of oats is three times the original 2 cups. Multiply both quantities by the same factor."
+  }
+]

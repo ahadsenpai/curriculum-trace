@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "title": "Grade 6 ratios — original example",
+  "standards": [
+    {"id": "LOCAL-RATIO-01", "label": "Use equivalent ratios to solve a practical problem"}
+  ],
+  "objectives": [
+    {"id": "SCALE-RATIO", "lesson": "Ratios in a recipe", "text": "Scale both terms of a ratio by the same factor.", "standards": ["LOCAL-RATIO-01"]}
+  ],
+  "items": [
+    {"id": "Q1", "kind": "assessment", "prompt": "One batch uses 3 cups of flour for 2 cups of oats. How much flour is needed for 6 cups of oats if the ratio stays the same?", "objectives": ["SCALE-RATIO"], "answer_id": "A1"}
+  ],
+  "answers": [
+    {"id": "A1", "text": "Use 9 cups of flour because 6 cups of oats is three times the original 2 cups. Multiply both quantities by the same factor."}
+  ],
+  "editions": {
+    "student": {"records": "student-records.json", "document": "student.txt"},
+    "teacher": {"records": "teacher-records.json", "document": "teacher.txt"},
+    "lms": {"records": "lms-records.json"}
+  }
+}
